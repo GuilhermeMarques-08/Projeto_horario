@@ -1,0 +1,65 @@
+/* Definições gerais */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Logótipo */
+.logo {
+    width: 400px;     /* tamanho do logótipo */
+    margin: 10px auto;
+    display: block;
+}
+
+/* Título */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Tabela */
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 90%;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 10px;
+}
+
+/*Cores por disciplina*/
+tr,td {
+.FIS { background-color: limegreen; }
+.MAT { background-color: rgb(240, 67, 67); }
+.PORT { background-color: lightskyblue;}
+.EF { background-color: pink; }
+.AINF { background-color: rgb(233, 245, 72); }
+}
+
+/*Cores por disciplina*/
+ul,li {
+.FIS { background-color: limegreen; }
+.MAT { background-color: rgb(240, 67, 67); }
+.PORT { background-color: lightskyblue;}
+.EF { background-color: pink; }
+.AINF { background-color: rgb(233, 245, 72); }
+}
+
+/* Cabeçalhos */
+th {
+    background-color: #333;
+    color: white;
+}
+
+/* Alternar cor das linhas */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
